@@ -1,328 +1,17 @@
 {
- "actualizado": "2026-12-20",
- "desde": "2026-12-07",
+ "actualizado": "2026-12-21",
+ "desde": "2026-12-14",
  "semanas": [
-  "2026-12-07",
   "2026-12-14",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-28"
  ],
  "avisos": {
   "2026-12-14": "Ligue 1: parón invernal hasta el 2 de enero.",
-  "2026-12-21": "Navidad: LaLiga solo juega el lunes 21 y vuelve en enero; Serie A vuelve el 2 de enero; Ligue 1 en parón invernal hasta el 2 de enero. F1 y Premier Padel, temporada terminada."
+  "2026-12-21": "Navidad: LaLiga solo juega el lunes 21 y vuelve el 2 de enero; Serie A vuelve el 2 de enero; Ligue 1 en parón invernal hasta el 2 de enero. F1 y Premier Padel, temporada terminada.",
+  "2026-12-28": "Premier League con jornadas 18 (29-30 dic) y 19 (1-3 ene). LaLiga, Serie A y Ligue 1 vuelven el 2 de enero. F1 y Premier Padel, temporada terminada."
  },
  "futbol": [
-  {
-   "d": "2026-12-07",
-   "t": "18:30",
-   "liga": "SA",
-   "local": "Venezia",
-   "visitante": "Sassuolo",
-   "jornada": "Giornata 14"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "20:45",
-   "liga": "SA",
-   "local": "Fiorentina",
-   "visitante": "Cagliari",
-   "jornada": "Giornata 14"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "21:00",
-   "liga": "LL",
-   "local": "Sevilla",
-   "visitante": "Málaga",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "20:00",
-   "liga": "LL",
-   "local": "Rayo Vallecano",
-   "visitante": "Athletic Club",
-   "jornada": "Jornada 8 (reanudación)"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Auxerre",
-   "visitante": "Toulouse",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "20:45",
-   "liga": "SA",
-   "local": "Udinese",
-   "visitante": "Frosinone",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "21:00",
-   "liga": "LL",
-   "local": "Elche",
-   "visitante": "Sevilla",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "14:00",
-   "liga": "LL",
-   "local": "Levante",
-   "visitante": "Alavés",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "15:00",
-   "liga": "SA",
-   "local": "Cagliari",
-   "visitante": "Venezia",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "16:00",
-   "liga": "PL",
-   "local": "Fulham",
-   "visitante": "Brentford",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "16:00",
-   "liga": "PL",
-   "local": "Ipswich",
-   "visitante": "Newcastle",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "16:00",
-   "liga": "PL",
-   "local": "Liverpool",
-   "visitante": "Leeds",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "16:15",
-   "liga": "LL",
-   "local": "Villarreal",
-   "visitante": "Rayo Vallecano",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "17:15",
-   "liga": "L1",
-   "local": "PSG",
-   "visitante": "Paris FC",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "18:00",
-   "liga": "SA",
-   "local": "Lecce",
-   "visitante": "Sassuolo",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "18:30",
-   "liga": "LL",
-   "local": "Málaga",
-   "visitante": "Barcelona",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "18:30",
-   "liga": "PL",
-   "local": "Man City",
-   "visitante": "Chelsea",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Angers",
-   "visitante": "Strasbourg",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Brest",
-   "visitante": "Troyes",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Le Havre",
-   "visitante": "Le Mans",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Nice",
-   "visitante": "Lens",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "20:45",
-   "liga": "SA",
-   "local": "Como",
-   "visitante": "Bologna",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "21:00",
-   "liga": "LL",
-   "local": "Betis",
-   "visitante": "Racing Santander",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "12:30",
-   "liga": "SA",
-   "local": "Lazio",
-   "visitante": "Roma",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "14:00",
-   "liga": "LL",
-   "local": "Atlético de Madrid",
-   "visitante": "Valencia",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "15:00",
-   "liga": "L1",
-   "local": "Lorient",
-   "visitante": "Lille",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "15:00",
-   "liga": "PL",
-   "local": "Arsenal",
-   "visitante": "Bournemouth",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "15:00",
-   "liga": "PL",
-   "local": "Brighton",
-   "visitante": "Everton",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "15:00",
-   "liga": "PL",
-   "local": "Sunderland",
-   "visitante": "Nottingham Forest",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "15:00",
-   "liga": "SA",
-   "local": "Inter",
-   "visitante": "Torino",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "16:15",
-   "liga": "LL",
-   "local": "Deportivo",
-   "visitante": "Athletic Club",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "17:15",
-   "liga": "L1",
-   "local": "Rennes",
-   "visitante": "Monaco",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "17:30",
-   "liga": "PL",
-   "local": "Coventry",
-   "visitante": "Aston Villa",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "18:00",
-   "liga": "SA",
-   "local": "Parma",
-   "visitante": "Fiorentina",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "18:30",
-   "liga": "LL",
-   "local": "Real Sociedad",
-   "visitante": "Getafe",
-   "jornada": "Jornada 16"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "20:00",
-   "liga": "PL",
-   "local": "Crystal Palace",
-   "visitante": "Man Utd",
-   "jornada": "Jornada 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "20:45",
-   "liga": "L1",
-   "local": "Lyon",
-   "visitante": "Marseille",
-   "jornada": "Journée 14"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "20:45",
-   "liga": "SA",
-   "local": "Napoli",
-   "visitante": "Milan",
-   "jornada": "Giornata 15"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "21:00",
-   "liga": "LL",
-   "local": "Real Madrid",
-   "visitante": "Osasuna",
-   "jornada": "Jornada 16"
-  },
   {
    "d": "2026-12-14",
    "t": "18:30",
@@ -674,33 +363,392 @@
    "local": "Crystal Palace",
    "visitante": "Arsenal",
    "jornada": "Jornada 17"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Hull City",
+   "visitante": "Leeds",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Tottenham",
+   "visitante": "Brighton",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "21:15",
+   "liga": "PL",
+   "local": "Everton",
+   "visitante": "Man City",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Coventry",
+   "visitante": "Brentford",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Crystal Palace",
+   "visitante": "Bournemouth",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Fulham",
+   "visitante": "Arsenal",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Man Utd",
+   "visitante": "Sunderland",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:30",
+   "liga": "PL",
+   "local": "Newcastle",
+   "visitante": "Nottingham Forest",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "21:15",
+   "liga": "PL",
+   "local": "Aston Villa",
+   "visitante": "Liverpool",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "21:15",
+   "liga": "PL",
+   "local": "Ipswich",
+   "visitante": "Chelsea",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "21:00",
+   "liga": "PL",
+   "local": "Leeds",
+   "visitante": "Everton",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "12:30",
+   "liga": "SA",
+   "local": "Cagliari",
+   "visitante": "Genoa",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "13:30",
+   "liga": "PL",
+   "local": "Brighton",
+   "visitante": "Man Utd",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "14:00",
+   "liga": "LL",
+   "local": "Rayo Vallecano",
+   "visitante": "Atlético de Madrid",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "15:00",
+   "liga": "SA",
+   "local": "Fiorentina",
+   "visitante": "Lazio",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "15:00",
+   "liga": "SA",
+   "local": "Torino",
+   "visitante": "Venezia",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "liga": "PL",
+   "local": "Arsenal",
+   "visitante": "Ipswich",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "liga": "PL",
+   "local": "Brentford",
+   "visitante": "Crystal Palace",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "liga": "PL",
+   "local": "Liverpool",
+   "visitante": "Coventry",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "liga": "PL",
+   "local": "Nottingham Forest",
+   "visitante": "Fulham",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "liga": "PL",
+   "local": "Sunderland",
+   "visitante": "Hull City",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:15",
+   "liga": "LL",
+   "local": "Levante",
+   "visitante": "Valencia",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "17:00",
+   "liga": "L1",
+   "local": "Brest",
+   "visitante": "Marseille",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "18:00",
+   "liga": "SA",
+   "local": "Roma",
+   "visitante": "Frosinone",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "18:30",
+   "liga": "LL",
+   "local": "Real Sociedad",
+   "visitante": "Osasuna",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "18:30",
+   "liga": "PL",
+   "local": "Bournemouth",
+   "visitante": "Aston Villa",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "20:45",
+   "liga": "SA",
+   "local": "Monza",
+   "visitante": "Milan",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "L1",
+   "local": "Lorient",
+   "visitante": "Auxerre",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "L1",
+   "local": "Monaco",
+   "visitante": "Nice",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "L1",
+   "local": "Paris FC",
+   "visitante": "Le Havre",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "L1",
+   "local": "Toulouse",
+   "visitante": "Angers",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "L1",
+   "local": "Troyes",
+   "visitante": "Rennes",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "21:00",
+   "liga": "LL",
+   "local": "Espanyol",
+   "visitante": "Barcelona",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "12:30",
+   "liga": "SA",
+   "local": "Inter",
+   "visitante": "Sassuolo",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "14:00",
+   "liga": "LL",
+   "local": "Villarreal",
+   "visitante": "Sevilla",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "15:00",
+   "liga": "L1",
+   "local": "Le Mans",
+   "visitante": "Lyon",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "15:00",
+   "liga": "PL",
+   "local": "Chelsea",
+   "visitante": "Newcastle",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "15:00",
+   "liga": "SA",
+   "local": "Como",
+   "visitante": "Lecce",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "15:00",
+   "liga": "SA",
+   "local": "Udinese",
+   "visitante": "Atalanta",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "16:15",
+   "liga": "LL",
+   "local": "Real Madrid",
+   "visitante": "Getafe",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "17:15",
+   "liga": "L1",
+   "local": "Lille",
+   "visitante": "Strasbourg",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "17:30",
+   "liga": "PL",
+   "local": "Man City",
+   "visitante": "Tottenham",
+   "jornada": "Jornada 19"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "18:00",
+   "liga": "SA",
+   "local": "Parma",
+   "visitante": "Napoli",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "18:30",
+   "liga": "LL",
+   "local": "Málaga",
+   "visitante": "Elche",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "18:30",
+   "liga": "LL",
+   "local": "Racing Santander",
+   "visitante": "Athletic Club",
+   "jornada": "Jornada 18"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "20:45",
+   "liga": "L1",
+   "local": "Lens",
+   "visitante": "PSG",
+   "jornada": "Journée 15"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "20:45",
+   "liga": "SA",
+   "local": "Bologna",
+   "visitante": "Juventus",
+   "jornada": "Giornata 17"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "21:00",
+   "liga": "LL",
+   "local": "Celta",
+   "visitante": "Deportivo",
+   "jornada": "Jornada 18"
   }
  ],
  "f1": [],
- "padel": [
-  {
-   "d": "2026-12-10",
-   "t": "",
-   "titulo": "Barcelona Finals · Cuartos de final",
-   "lugar": "Barcelona"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "",
-   "titulo": "Barcelona Finals · Cuartos de final",
-   "lugar": "Barcelona"
-  },
-  {
-   "d": "2026-12-12",
-   "t": "",
-   "titulo": "Barcelona Finals · Semifinales",
-   "lugar": "Barcelona"
-  },
-  {
-   "d": "2026-12-13",
-   "t": "",
-   "titulo": "Barcelona Finals · Final",
-   "lugar": "Barcelona"
-  }
- ]
+ "padel": []
 }
